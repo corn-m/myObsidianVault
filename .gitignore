@@ -1,0 +1,6 @@
+Assets/
+*.DS_Store
+*.png
+*.json
+.obsidian/plugins
+.obsidian/snippets
